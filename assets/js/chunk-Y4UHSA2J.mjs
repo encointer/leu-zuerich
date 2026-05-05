@@ -1,0 +1,2 @@
+import{Ha as r}from"./chunk-IAVSRDFO.mjs";r.loadWebFontsFromSelectors([]);var n=[],s=[".framer-Bv67W .framer-styles-preset-1rbm6jn:not(.rich-text-wrapper), .framer-Bv67W .framer-styles-preset-1rbm6jn.rich-text-wrapper a { --framer-link-hover-text-color: #595959; --framer-link-text-color: var(--token-818a283b-450e-452c-a8af-6b81d42f4181, #000000); --framer-link-text-decoration: underline; }"],m="framer-Bv67W";export{n as a,s as b,m as c};
+//# sourceMappingURL=chunk-Y4UHSA2J.mjs.map

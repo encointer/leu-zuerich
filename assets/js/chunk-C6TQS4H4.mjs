@@ -1,0 +1,2 @@
+import{a as t}from"./chunk-TLLHMVGK.mjs";function r(e,a){return{bodyClassName:"framer-body-ieDqkLRcl",breakpoints:[{hash:"1htmn8i"}],description:t(e,a).description,elements:{},title:t(e,a).title||"Gewer be Englisch Detail",viewport:"width=1200"}}var d=1,m={exports:{default:{type:"function",annotations:{framerContractVersion:"1"}},metadataVersion:{type:"variable",annotations:{framerContractVersion:"1"}},__FramerMetadata__:{type:"variable"}}};export{r as a,d as b,m as c};
+//# sourceMappingURL=chunk-C6TQS4H4.mjs.map
